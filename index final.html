@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ismail Khan, AI Automation Engineer</title>
+<meta name="claude:search" content="A dark sci-fi personal introduction website with a rotating 3D background for Ismail Khan, AI automation engineer and BCA graduate. It has a clickable workflow showing how he approaches automation, a short bio data table.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050b18;--card:rgba(14,30,54,.78);--ink:#e6f6ff;--mute:#9fbdd6;--line:#245077;--accent:#35e6ff;--on:#02141c;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Sora,system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:56px 20px}
+h1{font-size:clamp(2.4rem,9vw,4.2rem);line-height:1.05;margin:0 0 12px}
+h2{font-size:1.35rem;margin:56px 0 14px}
+p{margin:0 0 12px;color:var(--mute)}
+.role{font-size:1.2rem;color:var(--accent);font-weight:600}
+.flow{display:flex;flex-wrap:wrap;gap:22px}
+.flow button{flex:1 1 130px;position:relative;font:600 1rem Sora,system-ui,sans-serif;padding:18px 10px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer}
+.flow button:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:22px;border-top:2px solid var(--line)}
+.flow button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.flow button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-width:600px){.flow{flex-direction:column}.flow button{flex:none}.flow button:not(:last-child)::after{left:50%;top:100%;width:0;height:22px;border-top:0;border-left:2px solid var(--line)}}
+#out{margin-top:18px;min-height:3.4em;color:var(--ink)}
+dl{display:grid;grid-template-columns:minmax(110px,160px) 1fr;margin:0}
+dt,dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mute)}
+dd{font-weight:600}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1;perspective:900px}
+h1{text-shadow:0 0 18px rgba(53,230,255,.7)}
+h2{color:var(--accent)}
+.flow button{transition:transform .25s,box-shadow .25s}
+.flow button:hover,.flow button[aria-pressed="true"]{transform:translateY(-4px) rotateX(12deg);box-shadow:0 10px 26px rgba(53,230,255,.4)}
+dl{background:var(--card);padding:6px 18px;border:1px solid var(--line);border-radius:12px}
+@media(prefers-reduced-motion:reduce){.flow button{transition:none}}
+a{color:var(--accent);overflow-wrap:anywhere}
+[hidden]{display:none!important}
+.go{display:inline-block;font:600 1rem Sora,system-ui,sans-serif;padding:12px 20px;border:2px solid var(--accent);border-radius:10px;background:var(--card);color:var(--accent);text-decoration:none;cursor:pointer}
+#nodes{list-style:none;padding:0;max-width:340px;margin:24px auto}
+#nodes li{position:relative;margin-bottom:36px;padding:16px;border:2px solid var(--accent);border-radius:12px;background:var(--card);box-shadow:0 0 20px rgba(53,230,255,.35);animation:add .6s both}
+#nodes li+li::before{content:"";position:absolute;left:50%;bottom:100%;height:38px;border-left:3px dashed var(--accent);animation:wire .5s both}
+@keyframes add{from{opacity:0;transform:scale(.4) rotateX(70deg)}}
+@keyframes wire{from{height:0}}
+@media(prefers-reduced-motion:reduce){#nodes li,#nodes li::before{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<main id="home">
+<h1>Ismail Khan</h1>
+<p class="role">AI Automation Engineer</p>
+<p>I’m a BCA graduate who likes turning repetitive manual work into workflows that run reliably.</p>
+
+<h2>How I think about automation</h2>
+<p>Tap a step.</p>
+<div class="flow">
+<button aria-pressed="true" data-t="I start by finding the repeated task, who does it and where it goes wrong.">Understand</button>
+<button aria-pressed="false" data-t="I map the trigger, the data and each decision before connecting any tool.">Design</button>
+<button aria-pressed="false" data-t="I connect the tools so information moves without retyping.">Automate</button>
+<button aria-pressed="false" data-t="I check edge cases, such as two people wanting the same slot.">Test</button>
+</div>
+<p><a class="go" href="#automation">Run test automation</a></p>
+<p id="out" aria-live="polite">I start by finding the repeated task, who does it and where it goes wrong.</p>
+
+<h2>Bio data</h2>
+<dl>
+<dt>Name</dt><dd>Ismail Khan</dd>
+<dt>Role</dt><dd>AI Automation Engineer</dd>
+<dt>Date of birth</dt><dd>25 December 2005</dd>
+<dt>Education</dt><dd>BCA, graduated from Amity University, Noida</dd>
+<dt>Tools</dt><dd>n8n, Telegram Bot, Google Sheets, Google Calendar</dd>
+<dt>Looking for</dt><dd>Opportunities in AI and workflow automation</dd>
+<dt>Phone</dt><dd><a href="tel:+919289445693">+91 92894 45693</a></dd>
+<dt>Email</dt><dd><a href="mailto:mrbobby@gmail.com">mrbobby@gmail.com</a></dd>
+</dl>
+</main>
+<main id="automation" hidden>
+<p><a class="go" href="#home">Back to profile</a></p>
+<h2>Test automation</h2>
+<p>A demo of an n8n style workflow being built. This is an animation, not a live n8n connection.</p>
+<ol id="nodes"></ol>
+<p id="status" aria-live="polite"></p>
+<button class="go" id="replay">Run again</button>
+</main>
+<script>
+const out=document.getElementById('out'),btns=document.querySelectorAll('.flow button');
+btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.setAttribute('aria-pressed',x===b));out.textContent=b.dataset.t}));
+</script>
+<script>
+const list=document.getElementById('nodes'),st=document.getElementById('status');let timers=[];
+const steps=['Telegram Trigger: message received','AI Agent: understand the request','IF: is the slot free?','Google Sheets: save the record','Google Calendar: create the event','Telegram: send confirmation'];
+function run(){timers.forEach(clearTimeout);list.textContent='';st.textContent='Building workflow...';
+timers=steps.map((t,i)=>setTimeout(()=>{const li=document.createElement('li');li.textContent=t;list.append(li);if(i===steps.length-1)st.textContent='Demo workflow complete.'},i*800))}
+function route(){const a=location.hash==='#automation';document.getElementById('home').hidden=a;document.getElementById('automation').hidden=!a;scrollTo(0,0);if(a)run()}
+addEventListener('hashchange',route);document.getElementById('replay').addEventListener('click',run);route();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+if(window.THREE){try{
+const c=document.getElementById('net'),r=new THREE.WebGLRenderer({canvas:c,antialias:true,alpha:true});
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(60,1,.1,100);cam.position.z=14;
+const g=new THREE.Group();sc.add(g);
+const core=new THREE.Mesh(new THREE.IcosahedronGeometry(4,1),new THREE.MeshBasicMaterial({color:0x35e6ff,wireframe:true,transparent:true,opacity:.28}));
+core.position.set(3,2,0);g.add(core);
+const pts=[];for(let i=0;i<600;i++)pts.push((Math.random()-.5)*40,(Math.random()-.5)*40,(Math.random()-.5)*30);
+const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
+g.add(new THREE.Points(geo,new THREE.PointsMaterial({color:0x8fdcff,size:.09})));
+const size=()=>{r.setPixelRatio(Math.min(devicePixelRatio,2));r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();r.render(sc,cam)};
+addEventListener('resize',size);size();
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)(function loop(){core.rotation.x+=.003;core.rotation.y+=.005;g.rotation.y+=(mx*.4-g.rotation.y)*.03;g.rotation.x+=(my*.3+scrollY*.0002-g.rotation.x)*.03;r.render(sc,cam);requestAnimationFrame(loop)})();
+}catch(e){}}
+</script>
+</body>
+</html>
